@@ -1,0 +1,12 @@
+names:
+- drone
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: drones-pyom7
+  url: https://universe.roboflow.com/cvintern-3gusx/drones-pyom7/dataset/5
+  version: 5
+  workspace: cvintern-3gusx
+test: ../test/images
+train: ../train/images
+val: ../valid/images

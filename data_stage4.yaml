@@ -1,0 +1,5 @@
+path: /Users/irinalokteva/Desktop/ии
+train: [dataset/drone-dataset_rebuilt/train/images, /Users/irinalokteva/Desktop/ии/drones5_extra/images]
+val: dataset/drone-dataset_rebuilt/valid/images
+test: dataset/drone-dataset_rebuilt/test/images
+names: [Bird, Quadrocopter, Plane, Helicopter]
